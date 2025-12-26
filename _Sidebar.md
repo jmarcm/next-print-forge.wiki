@@ -1,0 +1,3 @@
+- Steps
+    - Create app from scratch
+    - Adding a new page to our site
