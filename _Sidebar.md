@@ -1,3 +1,3 @@
 - Steps
     - [Create app from scratch](https://github.com/jmarcm/next-print-forge/wiki/Create-app-from-scratch)
-    - Adding a new page to our site
+    - [Adding a new page to our site](Steps-Adding-a-new-page-to-our-site)
