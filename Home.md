@@ -15,3 +15,8 @@
    file as we saw in the last scrim, OR simply run `next dev` in the terminal.
 
 # Adding a new page to our site
+
+1. Create a new directory as a child of the app directory. Call it "about"
+1. Inside that new "about" directory, create a new file called "page.jsx"
+1. Export a React component that renders any kind of element. An `h1` for example.
+1. In the mini browser, type `/about` in the URL bar and hit enter. See what happens!
