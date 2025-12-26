@@ -1,3 +1,3 @@
 - Steps
-    - Create app from scratch
+    - [Create app from scratch](Steps/Create app from scratch)
     - Adding a new page to our site
